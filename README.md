@@ -21,14 +21,14 @@ It makes managing your existing Larp setup easier without replacing or modifying
 
 1. Download and extract a compatible **FULL Windows runtime package** from [SousaTrashBin’s releases](https://git.gtahub.st/sousanamain/larp/releases).
 2. Download the **launcher ZIP** from this repository’s Releases section.
-3. Extract it and run **SousaTrashBIN RDNA4 AMD.exe**. No building required.
-4. Under **Launcher Location**, browse to your Larp installation folder or its `bin` folder, then click **Load**.
-5. For a new installation, select **Series X** or **Series S** and choose your game executable when prompted.
-6. Review your settings, click **Save changes**, then **PLAY**.
+3. Open the src folder from my package in File Explorer with build.ps1 in it.
+4. Click an empty spot in the address bar at the top, type powershell and press Enter. A blue or dark PowerShell window opens, and its path should end in \src.
+5. Paste this and press Enter:
 
-**Already have Larp installed?** Start from step 2.
+powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 
-The launcher does not include the game or Larp runtime. Close the game before changing settings, warming shaders or installing updates and trainers.
+A new folder build now exists inside src. Open it and double-click SousaTrashBIN RDNA4 AMD.exe.
+
 
 ## Features
 
